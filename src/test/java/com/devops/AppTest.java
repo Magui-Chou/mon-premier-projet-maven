@@ -9,6 +9,6 @@ class AppTest {
     void testAddition() {
         int resultat = 2 + 3;
 
-        assertEquals(5, resultat);
+        assertEquals(6, resultat);
     }
 }
